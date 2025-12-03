@@ -200,14 +200,38 @@ const IpImagineCreationResult = () => {
   };
 
   const headerActions = (
-    <ChatHeaderActions
-      guestMode={guestMode}
-      onToggleGuest={handleToggleGuest}
-      walletButtonText="Connect"
-      walletButtonDisabled={true}
-      onWalletClick={() => {}}
-      showGuest={true}
-    />
+    <div className="flex items-center gap-3">
+      <button
+        onClick={() => navigate("/ip-imagine")}
+        className="px-3 py-1.5 rounded-lg border border-slate-600 hover:border-slate-500 text-slate-300 hover:text-white text-sm font-medium transition-colors flex items-center gap-2"
+        title="Go back to IP Imagine"
+        data-back-button
+      >
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          className="h-4 w-4"
+          fill="none"
+          viewBox="0 0 24 24"
+          stroke="currentColor"
+        >
+          <path
+            strokeLinecap="round"
+            strokeLinejoin="round"
+            strokeWidth={2}
+            d="M15 19l-7-7 7-7"
+          />
+        </svg>
+        Back
+      </button>
+      <ChatHeaderActions
+        guestMode={guestMode}
+        onToggleGuest={handleToggleGuest}
+        walletButtonText="Connect"
+        walletButtonDisabled={true}
+        onWalletClick={() => {}}
+        showGuest={true}
+      />
+    </div>
   );
 
   const sidebarExtras = (opts: { closeSidebar: () => void }) => (
@@ -230,6 +254,7 @@ const IpImagineCreationResult = () => {
       avatarSrc={null}
       actions={headerActions}
       sidebarExtras={sidebarExtras}
+      onLogoClick={() => navigate("/")}
     >
       <div className="chat-box px-3 sm:px-4 md:px-12 pt-4 pb-24 flex-1 overflow-y-auto bg-transparent scroll-smooth">
         <AnimatePresence mode="wait">
