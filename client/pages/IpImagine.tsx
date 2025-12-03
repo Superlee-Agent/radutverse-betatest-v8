@@ -11,6 +11,7 @@ import DashboardLayout from "@/components/layout/DashboardLayout";
 import ChatHeaderActions from "@/components/ip/assistant/ChatHeaderActions";
 import SidebarExtras from "@/components/ip/assistant/SidebarExtras";
 import IpImagineInput from "@/components/ip/imagine/Input";
+import TourGuide from "@/components/tour/TourGuide";
 import {
   PopularIPGrid,
   AddRemixImageModal,
@@ -23,6 +24,7 @@ import { calculatePerceptualHash } from "@/lib/utils/perceptual-hash";
 import { getImageVisionDescription } from "@/lib/utils/vision-api";
 import { compressToBlob, compressAndEnsureSize } from "@/lib/utils/image";
 import { CreationContext } from "@/context/CreationContext";
+import { IP_IMAGINE_TOUR } from "@/lib/tour-configs";
 
 const IpImagine = () => {
   const context = useContext(CreationContext);
@@ -454,6 +456,10 @@ const IpImagine = () => {
       avatarSrc={null}
       actions={headerActions}
       sidebarExtras={sidebarExtras}
+      onLogoClick={() => {
+        // Navigate back to IP Assistant
+        window.location.href = "/";
+      }}
     >
       <div className="chat-box px-3 sm:px-4 md:px-12 pt-4 pb-24 flex-1 overflow-y-auto bg-transparent scroll-smooth">
         <AnimatePresence initial={false} mode="popLayout">
@@ -733,6 +739,8 @@ const IpImagine = () => {
           />
         )}
       </AnimatePresence>
+
+      <TourGuide config={IP_IMAGINE_TOUR} enabled={true} />
     </DashboardLayout>
   );
 };

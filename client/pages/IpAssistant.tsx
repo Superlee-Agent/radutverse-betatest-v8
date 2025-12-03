@@ -11,6 +11,7 @@ import { IpAssistantSearch } from "@/components/ip/search";
 import { WhitelistDetailsModal } from "@/components/ip/assistant/WhitelistDetailsModal";
 import { WhitelistMonitor } from "@/components/ip/assistant/WhitelistMonitor";
 import { WelcomeScreen } from "@/components/ip/assistant/WelcomeScreen";
+import TourGuide from "@/components/tour/TourGuide";
 import {
   PopularIPGrid,
   AddRemixImageModal,
@@ -46,6 +47,7 @@ import type {
   ChatSession,
   Message,
 } from "@/lib/ip-assistant/types";
+import { IP_ASSISTANT_TOUR } from "@/lib/tour-configs";
 
 const IpAssistant = () => {
   const navigate = useNavigate();
@@ -4096,6 +4098,8 @@ const IpAssistant = () => {
           </motion.div>
         </div>
       )}
+
+      <TourGuide config={IP_ASSISTANT_TOUR} enabled={true} />
     </DashboardLayout>
   );
 };
