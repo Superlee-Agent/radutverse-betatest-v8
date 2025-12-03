@@ -47,6 +47,7 @@ import type {
   ChatSession,
   Message,
 } from "@/lib/ip-assistant/types";
+import { IP_ASSISTANT_TOUR } from "@/lib/tour-configs";
 
 const IpAssistant = () => {
   const navigate = useNavigate();
