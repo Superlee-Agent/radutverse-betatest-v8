@@ -82,8 +82,7 @@ export const TourGuide = ({
 
   useEffect(() => {
     const hasSeenTour =
-      config.storageKey &&
-      localStorage.getItem(config.storageKey) === "true";
+      config.storageKey && localStorage.getItem(config.storageKey) === "true";
     if (hasSeenTour || !enabled) {
       setIsVisible(false);
     } else {
@@ -97,9 +96,9 @@ export const TourGuide = ({
     }
 
     const updatePosition = () => {
-      const element = document.querySelector(currentStep.selector!) as
-        | HTMLElement
-        | null;
+      const element = document.querySelector(
+        currentStep.selector!,
+      ) as HTMLElement | null;
       const rect = getElementPosition(element);
       if (rect) {
         setElementRect(rect);
