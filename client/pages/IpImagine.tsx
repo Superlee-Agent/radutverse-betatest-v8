@@ -11,6 +11,7 @@ import DashboardLayout from "@/components/layout/DashboardLayout";
 import ChatHeaderActions from "@/components/ip/assistant/ChatHeaderActions";
 import SidebarExtras from "@/components/ip/assistant/SidebarExtras";
 import IpImagineInput from "@/components/ip/imagine/Input";
+import TourGuide from "@/components/tour/TourGuide";
 import {
   PopularIPGrid,
   AddRemixImageModal,
@@ -23,6 +24,7 @@ import { calculatePerceptualHash } from "@/lib/utils/perceptual-hash";
 import { getImageVisionDescription } from "@/lib/utils/vision-api";
 import { compressToBlob, compressAndEnsureSize } from "@/lib/utils/image";
 import { CreationContext } from "@/context/CreationContext";
+import { IP_IMAGINE_TOUR } from "@/lib/tour-configs";
 
 const IpImagine = () => {
   const context = useContext(CreationContext);
