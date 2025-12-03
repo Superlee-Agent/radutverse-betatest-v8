@@ -739,6 +739,8 @@ const IpImagine = () => {
           />
         )}
       </AnimatePresence>
+
+      <TourGuide config={IP_IMAGINE_TOUR} enabled={true} />
     </DashboardLayout>
   );
 };
