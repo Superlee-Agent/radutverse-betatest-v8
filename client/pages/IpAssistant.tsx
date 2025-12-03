@@ -4098,6 +4098,8 @@ const IpAssistant = () => {
           </motion.div>
         </div>
       )}
+
+      <TourGuide config={IP_ASSISTANT_TOUR} enabled={true} />
     </DashboardLayout>
   );
 };
