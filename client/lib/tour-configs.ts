@@ -29,7 +29,7 @@ export const IP_ASSISTANT_TOUR: TourConfig = {
     },
     {
       id: "sidebar",
-      selector: "[data-nav-item-ip-assistant]",
+      selector: "[data-nav-item='ip-imagine']",
       title: "Navigation Menu",
       description:
         "Use the sidebar to navigate between different tools: IP Assistant, IP Imagine, Portfolio, History, and Settings.",
