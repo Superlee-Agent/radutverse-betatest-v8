@@ -60,7 +60,7 @@ export const DashboardLayout = ({
         {navItems.map((item) => {
           const ItemIcon = item.icon;
           return (
-            <li key={item.id}>
+            <li key={item.id} data-nav-item={item.id}>
               <NavLink
                 to={item.to}
                 className={({ isActive }) => {
