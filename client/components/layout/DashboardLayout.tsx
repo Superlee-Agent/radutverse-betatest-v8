@@ -38,6 +38,7 @@ export const DashboardLayout = ({
     <button
       onClick={onLogoClick}
       className="flex w-full items-center gap-3 rounded-lg px-4 py-2.5 text-sm font-medium text-slate-300 border-0 bg-transparent hover:opacity-80 transition-opacity cursor-pointer"
+      type="button"
     >
       <span
         aria-hidden
